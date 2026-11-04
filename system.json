@@ -1,16 +1,17 @@
 {
   "id": "songs-for-the-dusk",
   "title": "Songs For The Dusk",
-  "description": "Songs For The Dusk game system.",
+  "description": "Songs For The Dusk game system based on the game by Kavita Poduri - https://yrgirlkv.itch.io/songsforthedusk.",
   "version": "0.0.1",
+  "license": "./LICENSE",
+  "manifest": "https://raw.githubusercontent.com/RhenaudTheLukark/foundry-sftd/master/system.json",
+  "url": "https://github.com/RhenaudTheLukark/foundry-sftd/",
   "compatibility": {
     "minimum": 13,
-    "verified": "13.351",
-    "maximum": 13
+    "verified": 14.370,
+    "maximum": 14
   },
-  "background": "systems/songs-for-the-dusk/images/BITD_title.webp",
-  "url": "https://github.com/RhenaudTheLukark/foundry-sftd/",
-  "manifest": "https://raw.githubusercontent.com/RhenaudTheLukark/foundry-sftd/master/system.json",
+  "background": "systems/songs-for-the-dusk/images/SftD_Title.png",
   "authors": [
     { "name": "megastruktur" },
     { "name": "drewg13" },
@@ -18,12 +19,8 @@
     { "name": "Dez384" },
     { "name": "RhenaudTheLukark" }
   ],
-  "esmodules": [
-    "module/blades.js"
-  ],
-  "styles": [
-    "styles/blades.css"
-  ],
+  "esmodules": [ "module/blades.js" ],
+  "styles": [ "styles/blades.css" ],
   "languages": [
     {
       "lang": "en",

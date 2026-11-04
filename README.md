@@ -15,45 +15,28 @@ If you have questions, please ask them on the #forged-in-the-dark channel of the
 
 - All bars can be adjusted by clicking on the box that you want to check. Clicking or right-clicking a checked box will uncheck it.
 - To add items you can click a corresponding link or drag items from compendium/game to the sheet.
-- All "class/crew" specific items are prefixed with first letters
-- To enable Deep Cuts options, use the settings menu.
+- All "class/crew" specific items are prefixed with first letters.
 
 - I don't want the "class/crew items" to be prepopulated, so the strider sheet contains less "compendium" info.
-- To see the description of Class, Vice, Background, etc you can just click added item and see all the info in the popup.
-- When adding a new item you can hower a "question-circle" icon to see the item's description.
-- To add Custom abilities just add a new "Foundry Item" of the corresponding type and fill all the necessary info. Then drag it to the sheet or add via button on a sheet.
+- To see the description of a Class, etc you can just click the added item and see all the info in a popup.
+- When adding a new item, you can hower a "question-circle" icon to see the item's description.
+- To add Custom abilities, foundations or items, just add a new "Foundry Item" of the corresponding type and fill all the necessary info. Then drag it to the sheet or add via button on a sheet.
 
 Classes:
-- (C)  Cutter
-- (G)  Ghost
-- (H)  Hound
-- (Hu) Hull
-- (Le) Leech
-- (Lu) Lurk
-- (Sl) Slide
-- (Sp) Spider
-- (V)  Vampire
-- (W)  Whisper
+- (A)   Aegis
+- (B)   Beacon
+- (C)   Charter
+- (K)   Kestrel
+- (Sch) Scholar
+- (Scr) Scrapper
+- (W)   Witch
 
 Crew Types:
-- (A)  Assassins
-- (B)  Bravos
-- (C)  Cult
-- (H)  Hawkers
-- (Sh) Shadows
-- (Sm) Smugglers
-
-## Screenshots
-
-### Strider Sheet, Crew Sheet and Clock
-![alt screen][screenshot_all]
-
-### Compendium
-![alt screen][screenshot_compendium]
-
-### Rolls
-![alt screen][screenshot_roll_1]
-![alt screen][screenshot_roll_2]
+- (A) Augurs
+- (C) Couriers
+- (M) Magpies
+- (R) Rangers
+- (S) Silvers
 
 ## Clocks
 Clocks are now here!
@@ -70,9 +53,3 @@ Clocks are now here!
 - This work is based on Songs For The Dusk (found at https://yrgirlkv.itch.io/songsforthedusk), product of Kavita Poduri, with game design by Quinn Vega (https://crtgirl.itch.io/), and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).
 - This game system for FoundryVTT is originated from the Blades In The Dark system made and maintained by Dez384 (https://github.com/dez384/foundryvtt-blades-in-the-dark)
 - Some assets were taken from here (thank you timdenee and joesinghaus): https://github.com/joesinghaus/Blades-in-the-Dark
-
-
-[screenshot_all]: ./images/screenshot_all.png "screenshot_all"
-[screenshot_compendium]: ./images/screenshot_compendium.png "screenshot_compendium"
-[screenshot_roll_1]: ./images/screenshot_roll_1.png "screenshot_roll_1"
-[screenshot_roll_2]: ./images/screenshot_roll_2.png "screenshot_roll_2"
