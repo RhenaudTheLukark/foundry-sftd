@@ -40,7 +40,7 @@ Crew Types:
 
 ## Clocks
 Clocks are now here!
-- To add clock go to Actors tab and create a new Actor of type "🕛 clock".
+- To add clock go to Actors tab and create a new Actor of type "🕛 Clock".
 - To share it to other players just drag it to a scene.
 
 ## Supported Languages
@@ -48,6 +48,7 @@ Clocks are now here!
 
 ## Troubleshooting
 - If you can't find the drag-n-dropped item, refer to "All Items" tab on each sheet.
+- NOTE: This system has been mostly tested and programmed on Foundry v13. Basic tests have been performed on v14, but issues may occur.
 
 ## Credits
 - This work is based on Songs For The Dusk (found at https://yrgirlkv.itch.io/songsforthedusk), product of Kavita Poduri, with game design by Quinn Vega (https://crtgirl.itch.io/), and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).
