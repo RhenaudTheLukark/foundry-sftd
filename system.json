@@ -2,10 +2,10 @@
   "id": "songs-for-the-dusk",
   "title": "Songs For The Dusk",
   "description": "Songs For The Dusk game system based on the game by Kavita Poduri - https://yrgirlkv.itch.io/songsforthedusk.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "./LICENSE",
   "manifest": "https://raw.githubusercontent.com/RhenaudTheLukark/foundry-sftd/refs/heads/master/system.json",
-  "download": "https://github.com/RhenaudTheLukark/foundry-sftd/archive/refs/tags/1.0.0.zip",
+  "download": "https://github.com/RhenaudTheLukark/foundry-sftd/archive/refs/tags/1.0.1.zip",
   "url": "https://github.com/RhenaudTheLukark/foundry-sftd/",
   "compatibility": {
     "minimum": "13",
