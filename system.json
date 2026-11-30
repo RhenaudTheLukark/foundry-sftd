@@ -4,25 +4,35 @@
   "description": "Songs For The Dusk game system based on the game by Kavita Poduri - https://yrgirlkv.itch.io/songsforthedusk.",
   "version": "1.0.0",
   "license": "./LICENSE",
-  "manifest": "https://raw.githubusercontent.com/RhenaudTheLukark/foundry-sftd/master/system.json",
+  "manifest": "https://raw.githubusercontent.com/RhenaudTheLukark/foundry-sftd/refs/heads/master/system.json",
   "download": "https://github.com/RhenaudTheLukark/foundry-sftd/archive/refs/tags/1.0.0.zip",
   "url": "https://github.com/RhenaudTheLukark/foundry-sftd/",
   "compatibility": {
-    "minimum": 13,
-    "verified": 14.370,
-    "maximum": 14
+    "minimum": "13",
+    "verified": "14.370",
+    "maximum": "14"
   },
   "background": "systems/songs-for-the-dusk/images/SftD_Title.png",
   "authors": [
-    { "name": "RhenaudTheLukark" }
+    {
+      "name": "RhenaudTheLukark",
+      "flags": {}
+    }
   ],
-  "esmodules": [ "module/blades.js" ],
-  "styles": [ "styles/blades.css" ],
+  "esmodules": [
+    "module/blades.js"
+  ],
+  "styles": [
+    {
+      "src": "styles/blades.css"
+    }
+  ],
   "languages": [
     {
       "lang": "en",
       "name": "English",
-      "path": "lang/en.json"
+      "path": "lang/en.json",
+      "flags": {}
     }
   ],
   "packs": [
@@ -32,7 +42,12 @@
       "system": "songs-for-the-dusk",
       "path": "packs/classes",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_00.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
     {
       "name": "item",
@@ -40,7 +55,12 @@
       "system": "songs-for-the-dusk",
       "path": "packs/items",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_05.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
     {
       "name": "ability",
@@ -48,7 +68,12 @@
       "system": "songs-for-the-dusk",
       "path": "packs/abilities",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_06.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
     {
       "name": "crew_type",
@@ -56,7 +81,12 @@
       "system": "songs-for-the-dusk",
       "path": "packs/crew_types",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_08.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
     {
       "name": "foundation",
@@ -64,7 +94,12 @@
       "system": "songs-for-the-dusk",
       "path": "packs/foundations",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_09.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
     {
       "name": "crew_ability",
@@ -72,15 +107,25 @@
       "system": "songs-for-the-dusk",
       "path": "packs/crew_abilities",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_10.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
-	  {
+    {
       "name": "faction",
       "label": "Factions",
       "system": "songs-for-the-dusk",
       "path": "packs/factions",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_12.webp",
-      "type": "Item"
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     },
     {
       "name": "npc",
@@ -88,24 +133,47 @@
       "system": "songs-for-the-dusk",
       "path": "packs/npcs",
       "banner": "systems/songs-for-the-dusk/images/compendium-banners/Doskvol_13.webp",
-      "type": "Actor"
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     }
   ],
   "packFolders": [
     {
       "name": "Strider Options",
       "sorting": "m",
-      "packs": ["class", "ability", "item"]
-	  },
+      "packs": [
+        "class",
+        "ability",
+        "item"
+      ],
+      "color": null,
+      "folders": []
+    },
     {
       "name": "Crew Options",
       "sorting": "m",
-      "packs": ["crew_type", "crew_ability", "foundation"]
-	  },
+      "packs": [
+        "crew_type",
+        "crew_ability",
+        "foundation"
+      ],
+      "color": null,
+      "folders": []
+    },
     {
       "name": "Factions & NPCs",
       "sorting": "m",
-      "packs": ["faction", "npc"]
-	  }
-  ]
+      "packs": [
+        "faction",
+        "npc"
+      ],
+      "color": null,
+      "folders": []
+    }
+  ],
+  "flags": {}
 }
